@@ -2,6 +2,8 @@ class Stage{
   String name = '';
   int age = 0;
 
+  get stage1 => null;
+
   bool isInprime(){
     return age < 15;
   }
@@ -10,6 +12,12 @@ class Stage{
     return age >= 15;
   }
 
+  bool isInPrimeThen(Stage stage2, dynamic stage1){
+    return stage1.age < stage2.age;
+  }
+  void inPrime(){
+    print(stage1.isInPrimeThen(stage1, stage1));
+  }
 
   void showAreYouInPrime(){
     if(isInprime()){
@@ -33,4 +41,6 @@ void main(){
 
   stage1.showAreYouInPrime();
   stage2.showAreYouInPrime();
+  stage1.isInPrimeThen(stage2, stage1);
+  
 }
