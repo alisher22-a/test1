@@ -41,7 +41,7 @@ class Parking {
     }
 
     void showCars() {
-        print("Cars of parking $name");
+        print("Cars of $name");
 
         for (var car in cars) {
             car.showInfo();
@@ -50,7 +50,7 @@ class Parking {
     }
 
     void showDrivers() {
-        print("Drivers of Parking $name");
+        print("Drivers of $name");
 
         for (var driver in drivers) {
             driver.showInfo();
